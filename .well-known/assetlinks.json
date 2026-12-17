@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.beedrix5.ripmonke",
+      "sha256_cert_fingerprints": ["79:48:B1:C4:03:75:77:06:7E:80:75:66:CE:72:B4:91:E0:25:02:42:FD:AA:CF:27:E4:44:A5:4F:10:86:E3:15"]
+    }
+  }
+]
